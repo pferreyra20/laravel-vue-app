@@ -1,0 +1,13 @@
+{
+  "appId": "com.pronetsiweb.sgt",
+  "appName": "SGT App",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "url":"https://pronetsiweb.com.ar/sgt_turneros/movete_consciente/public/",
+    "cleartext": true,
+    "allowNavigation": [
+      "pronetsiweb.com.ar"
+    ]
+  }
+}
